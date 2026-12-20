@@ -1,0 +1,6 @@
+{
+  "read": "2026-12-19",
+  "source": "https://epoch.ai/data/data-centers",
+  "licence": "CC BY 4.0",
+  "note": "Date the committed CSVs were downloaded from Epoch AI. The weekly refresh replaces them in the option gc_dcus_epoch; this is the fallback."
+}

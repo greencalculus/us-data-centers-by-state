@@ -14,7 +14,8 @@ import pathlib
 
 HERE = pathlib.Path(__file__).parent
 RETRIEVED = "2026-10-22"
-VERSION = "2026.10.22"
+VERSION = "2026.12.20"
+SNAP = HERE / "sources" / "2026-12"  # inputs read 19 Dec 2026 from the same weekly files greencalculus.com renders
 
 FIELDS = ["id", "source", "metric", "geography", "state", "value", "unit", "status",
           "as_of", "counts", "source_title", "source_url", "source_date", "retrieved", "notes"]
@@ -141,6 +142,61 @@ def rows():
     return out
 
 
+STATE_FIELDS = ["state", "state_name", "operating", "under_construction", "planned", "paused", "operating_and_pipeline",
+                "operating_mw", "under_construction_mw", "planned_mw", "pipeline_mw", "pipeline_to_operating_ratio",
+                "share_with_power_figure_pct", "as_of", "source", "source_url", "retrieved"]
+
+
+def states():
+    """Every state's count by stage and power from dcmap.us, as dcmap.us publishes them (state totals only)."""
+    d = json.loads((SNAP / "dcmap-states.json").read_text())
+    rows = []
+    for code, s in [("US", d["us"])] + sorted(d["states"].items(), key=lambda kv: -kv[1]["op"]):
+        pipe = round(s["mw_uc"] + s["mw_pl"], 1)
+        rows.append({
+            "state": code, "state_name": s["name"], "operating": s["op"], "under_construction": s["uc"],
+            "planned": s["pl"], "paused": s["paused"], "operating_and_pipeline": s["cur"],
+            "operating_mw": s["mw_op"], "under_construction_mw": s["mw_uc"], "planned_mw": s["mw_pl"],
+            "pipeline_mw": pipe, "pipeline_to_operating_ratio": round(pipe / s["mw_op"], 2) if s["mw_op"] else "",
+            "share_with_power_figure_pct": s["pct_pow"], "as_of": d["states_as_of"],
+            "source": "dcmap.us (US Data Center Map)", "source_url": s["url"], "retrieved": d["read"]})
+    return rows
+
+
+SITE_FIELDS = ["rank", "campus", "owner", "state", "town", "it_power_mw_now", "total_power_mw_now", "status",
+               "first_power", "planned_total_power_mw", "planned_by", "us_homes_equivalent_now", "confidence",
+               "evidence", "evidence_url", "source", "retrieved"]
+
+
+def sites():
+    """Epoch AI's US AI data centers (CC BY 4.0), ranked by IT power now, with the date each first drew power."""
+    e = json.loads((SNAP / "epoch-us-ranked.json").read_text())
+    kwh = e["home"]["kwh"]
+    rows, tl = [], []
+    for i, s in enumerate(e["sites"], 1):
+        on = next((d for d, it, mw in s["tl"] if it > 0), "")
+        st = "running" if s["it"] > 0 else "under_construction"
+        if s["it"] > 0 and s["peak"] > s["mw"]:
+            st = "running_and_growing"
+        rows.append({
+            "rank": i, "campus": s["name"], "owner": s["owner"], "state": s["st"], "town": s["town"],
+            "it_power_mw_now": s["it"], "total_power_mw_now": s["mw"], "status": st, "first_power": on,
+            "planned_total_power_mw": s["peak"], "planned_by": s["peak_date"],
+            "us_homes_equivalent_now": int(round(s["mw"] * 1000 * 8760 / kwh, -3)) if s["mw"] else 0,
+            "confidence": s["conf"] or "not stated", "evidence": s["src"][0], "evidence_url": s["src"][1],
+            "source": "Epoch AI, AI data centers (CC BY 4.0)", "retrieved": e["read"]})
+        for d, it, mw in s["tl"]:
+            tl.append({"campus": s["name"], "state": s["st"], "date": d, "it_power_mw": it, "total_power_mw": mw})
+    return rows, tl, e
+
+
+def write(name, fields, rows):
+    with open(HERE / name, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=fields)
+        w.writeheader()
+        w.writerows(rows)
+
+
 def main():
     rs = rows()
     with open(HERE / "us-data-centers.csv", "w", newline="") as fh:
@@ -148,9 +204,21 @@ def main():
         w.writeheader()
         w.writerows(rs)
     (HERE / "us-data-centers.json").write_text(json.dumps(
-        {"title": "US Data Centers by State: Every Published Count", "version": VERSION, "retrieved": RETRIEVED,
+        {"title": "US Data Centers by State: Every Published Count (compiled 22 October 2026)", "version": VERSION, "retrieved": RETRIEVED,
          "license": "CC-BY-4.0", "publisher": "GreenCalculus", "rows": rs}, indent=1, ensure_ascii=False) + "\n")
     print(len(rs), "rows")
+    st = states()
+    write("data-centers-by-state.csv", STATE_FIELDS, st)
+    si, tl, e = sites()
+    write("largest-ai-data-centers-us.csv", SITE_FIELDS, si)
+    write("ai-data-center-power-timelines-us.csv", ["campus", "state", "date", "it_power_mw", "total_power_mw"], tl)
+    (HERE / "home-electricity-basis.json").write_text(json.dumps(
+        {"us_home_kwh_per_year": round(e["home"]["kwh"], 1), "months": [e["home"]["from"], e["home"]["to"]],
+         "source": "US EIA, Form EIA-861M sales to ultimate customers, residential sales divided by residential customers, summed over 12 months",
+         "source_url": "https://www.eia.gov/electricity/data/eia861m/",
+         "method": "homes = MW x 1000 x 8760 / kWh per home; assumes the site draws that power every hour of the year, so it is an upper bound"},
+        indent=1) + "\n")
+    print(len(st), "state rows;", len(si), "campuses;", len(tl), "timeline points")
 
 
 if __name__ == "__main__":

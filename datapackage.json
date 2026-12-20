@@ -1,0 +1,329 @@
+{
+ "profile": "data-package",
+ "name": "us-data-centers-by-state",
+ "title": "US Data Centers by State: Counts, Power and the Largest AI Campuses",
+ "version": "2026.12.20",
+ "created": "2026-12-20",
+ "id": "https://doi.org/10.5281/zenodo.23557980",
+ "homepage": "https://greencalculus.com/data/data-centers-by-state/",
+ "description": "How many data centers each US state has by stage and the power each stage publishes, the largest US AI campuses by power drawn today with timelines, and every published count side by side.",
+ "keywords": [
+  "data centers by state",
+  "largest data centers",
+  "AI data centers",
+  "data center power",
+  "data center pipeline"
+ ],
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Jeremiah Say",
+   "role": "author",
+   "organization": "GreenCalculus",
+   "path": "https://orcid.org/0009-0009-2025-7691"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Epoch AI, AI data centers",
+   "path": "https://epoch.ai/data/data-centers",
+   "license": "CC-BY-4.0"
+  },
+  {
+   "title": "dcmap.us, US Data Center Map",
+   "path": "https://dcmap.us/"
+  },
+  {
+   "title": "US EIA, Form EIA-861M",
+   "path": "https://www.eia.gov/electricity/data/eia861m/"
+  },
+  {
+   "title": "US Census Bureau, County Business Patterns 2023",
+   "path": "https://www.census.gov/programs-surveys/cbp.html"
+  }
+ ],
+ "resources": [
+  {
+   "name": "data-centers-by-state",
+   "path": "data-centers-by-state.csv",
+   "title": "Data centers by state, by stage and power",
+   "description": "Every state count by stage and the power each stage publishes, as dcmap.us publishes them on 4 December 2026.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "dcmap.us, US Data Center Map",
+     "path": "https://dcmap.us/"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string",
+      "description": "Two-letter state code; US for the national row"
+     },
+     {
+      "name": "state_name",
+      "type": "string",
+      "description": "State name"
+     },
+     {
+      "name": "operating",
+      "type": "integer",
+      "description": "Operating entries"
+     },
+     {
+      "name": "under_construction",
+      "type": "integer",
+      "description": "Entries under construction"
+     },
+     {
+      "name": "planned",
+      "type": "integer",
+      "description": "Planned entries"
+     },
+     {
+      "name": "paused",
+      "type": "integer",
+      "description": "Paused entries"
+     },
+     {
+      "name": "operating_and_pipeline",
+      "type": "integer",
+      "description": "Operating + under construction + planned"
+     },
+     {
+      "name": "operating_mw",
+      "type": "number",
+      "description": "Reported power of operating entries, MW"
+     },
+     {
+      "name": "under_construction_mw",
+      "type": "number",
+      "description": "Reported power under construction, MW"
+     },
+     {
+      "name": "planned_mw",
+      "type": "number",
+      "description": "Announced power of planned entries, MW"
+     },
+     {
+      "name": "pipeline_mw",
+      "type": "number",
+      "description": "Under construction + planned, MW"
+     },
+     {
+      "name": "pipeline_to_operating_ratio",
+      "type": "number",
+      "description": "pipeline_mw / operating_mw"
+     },
+     {
+      "name": "share_with_power_figure_pct",
+      "type": "number",
+      "description": "Share of entries publishing a power figure, %"
+     },
+     {
+      "name": "as_of",
+      "type": "date",
+      "description": "Date the figures describe"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Publisher"
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "description": "State page at dcmap.us"
+     },
+     {
+      "name": "retrieved",
+      "type": "date",
+      "description": "Date read"
+     }
+    ]
+   }
+  },
+  {
+   "name": "largest-ai-data-centers-us",
+   "path": "largest-ai-data-centers-us.csv",
+   "title": "Largest US AI data centers by IT power now",
+   "description": "The 79 US AI campuses in Epoch AI's database, ranked by IT power drawn today, with first-power date, planned power and a US homes equivalent.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Epoch AI, AI data centers",
+     "path": "https://epoch.ai/data/data-centers",
+     "license": "CC-BY-4.0"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer",
+      "description": "Order by IT power now, then planned power"
+     },
+     {
+      "name": "campus",
+      "type": "string",
+      "description": "Campus name (Epoch AI)"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Owner (Epoch AI)"
+     },
+     {
+      "name": "state",
+      "type": "string",
+      "description": "Two-letter state code"
+     },
+     {
+      "name": "town",
+      "type": "string",
+      "description": "Town"
+     },
+     {
+      "name": "it_power_mw_now",
+      "type": "number",
+      "description": "IT power today, MW"
+     },
+     {
+      "name": "total_power_mw_now",
+      "type": "number",
+      "description": "Total facility power today, MW"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "running, running_and_growing or under_construction"
+     },
+     {
+      "name": "first_power",
+      "type": "date",
+      "description": "First date with IT power above zero"
+     },
+     {
+      "name": "planned_total_power_mw",
+      "type": "number",
+      "description": "Largest total power in the timeline, MW"
+     },
+     {
+      "name": "planned_by",
+      "type": "date",
+      "description": "Date Epoch expects the planned power"
+     },
+     {
+      "name": "us_homes_equivalent_now",
+      "type": "integer",
+      "description": "US homes using as much electricity a year, if total power is drawn all year; upper bound"
+     },
+     {
+      "name": "confidence",
+      "type": "string",
+      "description": "Epoch confidence in the timeline"
+     },
+     {
+      "name": "evidence",
+      "type": "string",
+      "description": "Main document Epoch cites"
+     },
+     {
+      "name": "evidence_url",
+      "type": "string",
+      "description": "Link to that document"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Publisher and licence"
+     },
+     {
+      "name": "retrieved",
+      "type": "date",
+      "description": "Date read"
+     }
+    ]
+   }
+  },
+  {
+   "name": "ai-data-center-power-timelines-us",
+   "path": "ai-data-center-power-timelines-us.csv",
+   "title": "US AI data center power timelines",
+   "description": "IT and total power per campus and date; dates after retrieval are Epoch AI expectations.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "sources": [
+    {
+     "title": "Epoch AI, AI data centers",
+     "path": "https://epoch.ai/data/data-centers",
+     "license": "CC-BY-4.0"
+    }
+   ],
+   "schema": {
+    "fields": [
+     {
+      "name": "campus",
+      "type": "string",
+      "description": "Campus name"
+     },
+     {
+      "name": "state",
+      "type": "string",
+      "description": "Two-letter state code"
+     },
+     {
+      "name": "date",
+      "type": "date",
+      "description": "Date the power level starts"
+     },
+     {
+      "name": "it_power_mw",
+      "type": "number",
+      "description": "IT power from that date, MW"
+     },
+     {
+      "name": "total_power_mw",
+      "type": "number",
+      "description": "Total facility power from that date, MW"
+     }
+    ]
+   }
+  },
+  {
+   "name": "us-data-centers",
+   "path": "us-data-centers.csv",
+   "title": "Every published count of US data centers, side by side",
+   "description": "128 published counts and related electricity, water and Virginia figures, values as published, compiled 22 October 2026. Columns are described in README.md.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8"
+  },
+  {
+   "name": "home-electricity-basis",
+   "path": "home-electricity-basis.json",
+   "title": "US home electricity basis for the homes equivalent",
+   "format": "json",
+   "mediatype": "application/json",
+   "sources": [
+    {
+     "title": "US EIA, Form EIA-861M",
+     "path": "https://www.eia.gov/electricity/data/eia861m/"
+    }
+   ]
+  }
+ ]
+}

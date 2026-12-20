@@ -1,0 +1,483 @@
+campus,state,date,it_power_mw,total_power_mw
+Colossus 2,TN,2025-02-28,0,0
+Colossus 2,TN,2025-09-08,0,0
+Colossus 2,TN,2025-10-19,239,323
+Colossus 2,TN,2026-01-13,239,323
+Colossus 2,TN,2026-04-06,490,661
+Colossus 2,TN,2026-06-15,946,1276
+Colossus 2,TN,2026-08-20,946,1276
+Colossus 2,TN,2026-09-16,1119,1510
+Colossus 2,TN,2026-10-06,1119,1510
+Colossus 2,TN,2026-10-28,1246,1680
+Colossus 2,TN,2027-02-05,1511,2037
+Colossus 2,TN,2027-03-05,1776,2395
+Anthropic-Amazon New Carlisle,IN,2024-02-09,0,0
+Anthropic-Amazon New Carlisle,IN,2024-06-10,0,0
+Anthropic-Amazon New Carlisle,IN,2025-05-10,0,0
+Anthropic-Amazon New Carlisle,IN,2025-06-23,398,478
+Anthropic-Amazon New Carlisle,IN,2025-09-26,398,478
+Anthropic-Amazon New Carlisle,IN,2025-10-17,398,478
+Anthropic-Amazon New Carlisle,IN,2025-12-23,626,751
+Anthropic-Amazon New Carlisle,IN,2026-02-09,626,751
+Anthropic-Amazon New Carlisle,IN,2026-03-23,910,1092
+Anthropic-Amazon New Carlisle,IN,2026-06-03,910,1092
+Anthropic-Amazon New Carlisle,IN,2026-10-19,1037,1244
+Anthropic-Amazon New Carlisle,IN,2028-03-17,1925,2310
+Meta Prometheus,OH,2022-04-14,0,0
+Meta Prometheus,OH,2025-06-01,0,0
+Meta Prometheus,OH,2025-07-01,176,228
+Meta Prometheus,OH,2025-09-20,230,299
+Meta Prometheus,OH,2025-10-14,306,397
+Meta Prometheus,OH,2026-01-18,544,707
+Meta Prometheus,OH,2026-03-12,544,707
+Meta Prometheus,OH,2026-05-18,544,707
+Meta Prometheus,OH,2026-08-31,646,840
+Meta Prometheus,OH,2026-11-30,833,1083
+Meta Prometheus,OH,2027-01-15,897,1167
+Meta Prometheus,OH,2027-02-28,995,1294
+Meta Prometheus,OH,2027-04-15,1059,1377
+Meta Prometheus,OH,2027-05-06,1213,1577
+Meta Prometheus,OH,2027-07-14,1277,1660
+Meta Prometheus,OH,2027-09-30,1421,1848
+Meta Prometheus,OH,2028-07-01,1421,1848
+OpenAI Stargate Abilene,TX,2024-05-31,0,0
+OpenAI Stargate Abilene,TX,2025-06-28,0,0
+OpenAI Stargate Abilene,TX,2025-09-26,103,144
+OpenAI Stargate Abilene,TX,2025-12-24,206,288
+OpenAI Stargate Abilene,TX,2026-01-15,206,288
+OpenAI Stargate Abilene,TX,2026-03-24,206,288
+OpenAI Stargate Abilene,TX,2026-05-23,412,577
+OpenAI Stargate Abilene,TX,2026-07-28,412,577
+OpenAI Stargate Abilene,TX,2026-09-10,618,865
+OpenAI Stargate Abilene,TX,2026-11-01,824,1154
+Microsoft Fairwater Atlanta,GA,2023-04-09,0,0
+Microsoft Fairwater Atlanta,GA,2025-10-14,321,433
+Microsoft Fairwater Atlanta,GA,2026-02-13,321,433
+Microsoft Fairwater Atlanta,GA,2026-05-15,321,433
+Microsoft Fairwater Atlanta,GA,2026-06-14,636,859
+Microsoft Fairwater Wisconsin,WI,2023-07-14,0,0
+Microsoft Fairwater Wisconsin,WI,2025-09-26,0,0
+Microsoft Fairwater Wisconsin,WI,2026-01-28,0,0
+Microsoft Fairwater Wisconsin,WI,2026-04-16,369,442
+Microsoft Fairwater Wisconsin,WI,2026-05-15,369,442
+Microsoft Fairwater Wisconsin,WI,2026-10-23,369,442
+Microsoft Fairwater Wisconsin,WI,2028-09-01,737,885
+Microsoft Fairwater Wisconsin,WI,2029-02-01,1657,1988
+Microsoft Fairwater Wisconsin,WI,2030-03-30,2347,2816
+Google Pryor (North),OK,2019-08-01,0,0
+Google Pryor (North),OK,2024-07-19,53,63
+Google Pryor (North),OK,2025-01-28,53,63
+Google Pryor (North),OK,2025-10-19,53,63
+Google Pryor (North),OK,2026-05-26,53,63
+Google Pryor (North),OK,2026-09-06,368,442
+Colossus 1,TN,2024-04-24,0,0
+Colossus 1,TN,2024-08-11,35,45
+Colossus 1,TN,2024-09-02,139,181
+Colossus 1,TN,2025-02-17,278,361
+Colossus 1,TN,2025-03-06,278,361
+Colossus 1,TN,2025-07-22,340,442
+Colossus 1,TN,2025-09-17,268,348
+Colossus 1,TN,2025-10-19,268,348
+Colossus 1,TN,2025-11-07,340,442
+Colossus 1,TN,2026-02-11,340,425
+Colossus 1,TN,2026-05-06,340,425
+Colossus 1,TN,2026-06-01,340,425
+Colossus 1,TN,2026-06-15,340,425
+Google New Albany,OH,2021-03-01,0,0
+Google New Albany,OH,2024-04-20,67,80
+Google New Albany,OH,2024-09-13,144,173
+Google New Albany,OH,2025-06-01,222,267
+Google New Albany,OH,2025-10-14,333,400
+Google New Albany,OH,2026-01-18,333,400
+Google New Albany,OH,2026-03-12,333,400
+Google New Albany,OH,2026-05-18,333,400
+Google Columbus,OH,2021-10-01,0,0
+Google Columbus,OH,2023-07-01,0,0
+Google Columbus,OH,2024-04-01,65,78
+Google Columbus,OH,2025-03-01,130,156
+Google Columbus,OH,2025-10-01,216,260
+Google Columbus,OH,2026-02-21,216,260
+Google Columbus,OH,2026-05-01,303,364
+Google Columbus,OH,2026-08-05,303,364
+Google Columbus,OH,2027-07-01,386,464
+Amazon Madison Mega Site,MS,2023-10-02,0,0
+Amazon Madison Mega Site,MS,2025-03-11,0,0
+Amazon Madison Mega Site,MS,2025-06-23,284,341
+Amazon Madison Mega Site,MS,2025-10-04,284,341
+Amazon Madison Mega Site,MS,2026-06-04,284,341
+Amazon Madison Mega Site,MS,2027-03-01,284,478
+Amazon Madison Mega Site,MS,2028-03-15,683,819
+CoreWeave Denton TX,TX,2024-11-01,0,0
+CoreWeave Denton TX,TX,2025-05-31,8,11
+CoreWeave Denton TX,TX,2025-12-31,67,94
+CoreWeave Denton TX,TX,2026-02-23,131,183
+CoreWeave Denton TX,TX,2026-03-02,131,183
+CoreWeave Denton TX,TX,2026-07-03,262,367
+CoreWeave Denton TX,TX,2026-09-01,262,367
+CoreWeave Denton TX,TX,2027-05-31,282,395
+QTS Richmond 1,VA,2023-09-01,0,0
+QTS Richmond 1,VA,2023-11-02,0,0
+QTS Richmond 1,VA,2024-01-29,47,66
+QTS Richmond 1,VA,2024-06-23,94,132
+QTS Richmond 1,VA,2025-02-04,142,199
+QTS Richmond 1,VA,2025-06-03,190,266
+QTS Richmond 1,VA,2025-11-19,238,333
+QTS Richmond 1,VA,2025-12-31,238,333
+QTS Richmond 1,VA,2026-02-13,238,333
+Google Bristow,VA,2021-07-01,0,0
+Google Bristow,VA,2024-04-29,87,104
+Google Bristow,VA,2025-04-29,174,208
+Google Bristow,VA,2026-05-20,238,286
+Google Omaha,NE,2021-11-25,0,0
+Google Omaha,NE,2024-04-08,79,95
+Google Omaha,NE,2024-07-29,79,95
+Google Omaha,NE,2024-11-19,158,189
+Google Omaha,NE,2025-03-16,158,189
+Google Omaha,NE,2025-04-21,158,189
+Google Omaha,NE,2025-10-21,158,189
+Google Omaha,NE,2026-05-15,158,189
+Google Omaha,NE,2026-06-30,237,284
+Google Omaha,NE,2028-01-23,316,379
+Google Omaha,NE,2028-07-23,395,474
+Google Council Bluffs (East),IA,2022-09-06,0,0
+Google Council Bluffs (East),IA,2024-11-19,79,95
+Google Council Bluffs (East),IA,2025-06-15,158,190
+Google Council Bluffs (East),IA,2025-07-19,158,190
+Google Council Bluffs (East),IA,2026-01-11,158,190
+Google Council Bluffs (East),IA,2026-07-07,237,284
+Google Papillion,NE,2020-03-04,0,0
+Google Papillion,NE,2022-10-16,0,0
+Google Papillion,NE,2023-01-23,79,95
+Google Papillion,NE,2024-02-15,79,95
+Google Papillion,NE,2024-08-03,237,284
+Google Papillion,NE,2025-11-03,237,284
+Google Papillion,NE,2026-05-04,237,284
+Amazon Ridgeland,MS,2024-02-24,0,0
+Amazon Ridgeland,MS,2025-10-04,0,0
+Amazon Ridgeland,MS,2026-05-15,228,273
+Amazon Ridgeland,MS,2027-02-09,284,341
+Amazon Ridgeland,MS,2028-09-29,840,1008
+AWS New Albany,OH,2022-06-01,0,0
+AWS New Albany,OH,2024-12-01,113,136
+AWS New Albany,OH,2026-03-12,213,255
+AWS New Albany,OH,2026-05-18,213,255
+AWS New Albany,OH,2027-07-01,338,405
+Anthropic Lake Mariner,NY,2025-06-11,0,0
+Anthropic Lake Mariner,NY,2026-03-02,0,0
+Anthropic Lake Mariner,NY,2026-05-31,42,49
+Anthropic Lake Mariner,NY,2026-07-23,42,49
+Anthropic Lake Mariner,NY,2026-10-31,210,245
+Anthropic Lake Mariner,NY,2027-03-31,378,441
+Microsoft Goodyear,AZ,2021-06-21,0,0
+Microsoft Goodyear,AZ,2023-04-24,40,53
+Microsoft Goodyear,AZ,2025-01-16,81,105
+Microsoft Goodyear,AZ,2025-09-01,202,263
+Microsoft Goodyear,AZ,2025-11-12,202,263
+Microsoft Goodyear,AZ,2026-04-27,202,263
+Microsoft Project Osmium,IA,2018-12-18,0,0
+Microsoft Project Osmium,IA,2021-01-01,48,57
+Microsoft Project Osmium,IA,2023-06-30,95,114
+Microsoft Project Osmium,IA,2025-03-01,190,228
+Microsoft Project Osmium,IA,2025-10-08,190,228
+Microsoft Project Osmium,IA,2026-06-16,190,228
+Google Mesa,AZ,2023-08-01,0,0
+Google Mesa,AZ,2025-07-01,90,126
+Google Mesa,AZ,2025-09-07,90,126
+Google Mesa,AZ,2026-05-15,90,126
+Google Mesa,AZ,2026-08-15,183,237
+QTS Richmond 2,VA,2022-04-01,0,0
+QTS Richmond 2,VA,2024-01-29,0,0
+QTS Richmond 2,VA,2024-06-23,0,0
+QTS Richmond 2,VA,2025-02-04,72,101
+QTS Richmond 2,VA,2025-11-19,72,101
+QTS Richmond 2,VA,2025-12-31,144,202
+QTS Richmond 2,VA,2026-02-13,144,202
+QTS Richmond 2,VA,2026-05-14,180,252
+Meta-QTS Hillsboro 2,OR,2021-04-01,0,0
+Meta-QTS Hillsboro 2,OR,2023-04-29,0,0
+Meta-QTS Hillsboro 2,OR,2023-08-02,45,61
+Meta-QTS Hillsboro 2,OR,2024-11-08,180,243
+Meta-QTS Hillsboro 2,OR,2025-04-14,180,243
+Meta-QTS Hillsboro 2,OR,2026-04-17,180,243
+Meta Rosemount,MN,2024-02-01,0,0
+Meta Rosemount,MN,2026-03-21,0,0
+Meta Rosemount,MN,2026-06-19,178,241
+Meta Jeffersonville,IN,2024-02-01,0,0
+Meta Jeffersonville,IN,2026-03-06,0,0
+Meta Jeffersonville,IN,2026-06-04,178,241
+Meta Temple,TX,2022-04-01,0,0
+Meta Temple,TX,2023-02-05,0,0
+Meta Temple,TX,2023-04-01,0,0
+Meta Temple,TX,2025-11-15,0,0
+Meta Temple,TX,2025-12-09,152,198
+Meta Temple,TX,2026-02-24,152,198
+Meta Temple,TX,2026-09-30,178,231
+Google Fort Wayne,IN,2024-03-01,0,0
+Google Fort Wayne,IN,2024-09-13,0,0
+Google Fort Wayne,IN,2025-06-10,0,0
+Google Fort Wayne,IN,2025-10-01,0,0
+Google Fort Wayne,IN,2026-03-01,0,0
+Google Fort Wayne,IN,2026-08-19,0,0
+Google Fort Wayne,IN,2026-12-01,173,207
+Google Fort Wayne,IN,2027-03-31,345,414
+Google Fort Wayne,IN,2027-08-28,518,621
+Google Fort Wayne,IN,2028-01-25,690,828
+Google Fort Wayne,IN,2028-06-23,863,1035
+Google Storey County,NV,2019-03-18,0,0
+Google Storey County,NV,2023-08-30,81,107
+Google Storey County,NV,2025-03-11,81,107
+Google Storey County,NV,2025-06-30,161,214
+Google Storey County,NV,2025-09-28,161,214
+Google Storey County,NV,2026-04-13,161,214
+Google Storey County,NV,2027-06-30,300,389
+Google Red Oak,TX,2023-03-01,0,0
+Google Red Oak,TX,2025-08-25,77,93
+Google Red Oak,TX,2026-02-06,77,93
+Google Red Oak,TX,2026-12-01,154,185
+Google The Dalles,OR,2023-03-01,0,0
+Google The Dalles,OR,2025-03-07,77,93
+Google The Dalles,OR,2026-04-29,154,185
+Meta Montgomery,AL,2024-03-01,0,0
+Meta Montgomery,AL,2025-07-04,0,0
+Meta Montgomery,AL,2026-03-20,0,0
+Meta Montgomery,AL,2026-06-18,153,199
+Meta Montgomery,AL,2027-02-02,204,266
+Meta Montgomery,AL,2027-02-23,358,465
+Meta Cheyenne,WY,2024-05-01,0,0
+Meta Cheyenne,WY,2025-01-30,0,0
+Meta Cheyenne,WY,2026-03-22,0,0
+Meta Cheyenne,WY,2026-07-25,152,182
+Meta Cheyenne,WY,2027-02-15,207,249
+Meta Kuna,ID,2022-07-01,0,0
+Meta Kuna,ID,2026-03-15,0,0
+Meta Kuna,ID,2026-06-01,152,198
+Meta Huntsville,AL,2021-12-13,0,0
+Meta Huntsville,AL,2025-03-03,0,0
+Meta Huntsville,AL,2025-11-04,0,0
+Meta Huntsville,AL,2026-02-02,0,0
+Meta Huntsville,AL,2026-03-04,78,105
+Meta Huntsville,AL,2026-06-02,146,198
+QTS Richmond 3,VA,2024-04-01,0,0
+QTS Richmond 3,VA,2025-02-04,0,0
+QTS Richmond 3,VA,2025-11-19,0,0
+QTS Richmond 3,VA,2025-12-31,0,0
+QTS Richmond 3,VA,2026-02-13,48,67
+QTS Richmond 3,VA,2026-05-14,144,202
+QTS Richmond 3,VA,2027-02-13,240,336
+Google Lincoln,NE,2023-06-01,0,0
+Google Lincoln,NE,2025-10-23,0,0
+Google Lincoln,NE,2026-05-12,141,170
+Google Lincoln,NE,2027-10-01,283,339
+Google Lancaster,OH,2021-10-01,0,0
+Google Lancaster,OH,2024-01-01,68,82
+Google Lancaster,OH,2025-09-11,68,82
+Google Lancaster,OH,2025-10-31,137,164
+Google Lancaster,OH,2026-03-12,137,164
+Meta Eagle Mountain,UT,2023-08-01,0,0
+Meta Eagle Mountain,UT,2025-09-08,0,0
+Meta Eagle Mountain,UT,2025-12-07,133,179
+Meta Eagle Mountain,UT,2026-05-02,133,179
+Coreweave Helios,TX,2025-05-01,0,0
+Coreweave Helios,TX,2025-08-27,0,0
+Coreweave Helios,TX,2026-04-04,0,0
+Coreweave Helios,TX,2026-06-17,0,0
+Coreweave Helios,TX,2026-08-30,132,200
+Coreweave Helios,TX,2028-01-01,396,600
+Coreweave Helios,TX,2029-01-01,528,800
+Meta Aiken,SC,2024-03-01,0,0
+Meta Aiken,SC,2026-04-08,0,0
+Meta Aiken,SC,2026-08-07,69,90
+Meta Aiken,SC,2026-11-05,129,168
+Meta Los Lunas,NM,2024-07-24,0,0
+Meta Los Lunas,NM,2026-03-01,87,114
+Meta Los Lunas,NM,2026-07-28,87,114
+Meta Los Lunas,NM,2026-10-26,118,147
+Meta Los Lunas,NM,2028-01-01,218,273
+AWS Berwick,PA,2021-07-01,0,0
+AWS Berwick,PA,2023-01-17,0,0
+AWS Berwick,PA,2024-03-04,0,0
+AWS Berwick,PA,2024-06-01,0,0
+AWS Berwick,PA,2025-09-09,47,66
+AWS Berwick,PA,2026-01-07,77,102
+AWS Berwick,PA,2026-03-12,77,102
+AWS Berwick,PA,2026-05-05,77,102
+AWS Berwick,PA,2026-08-01,108,139
+AWS Berwick,PA,2027-08-01,169,212
+Google Kansas City East,MO,2023-12-01,0,0
+Google Kansas City East,MO,2024-03-01,0,0
+Google Kansas City East,MO,2024-10-01,0,0
+Google Kansas City East,MO,2025-07-01,0,0
+Google Kansas City East,MO,2025-11-01,0,0
+Google Kansas City East,MO,2026-04-16,0,0
+Google Kansas City East,MO,2026-08-01,105,126
+Google Midlothian,TX,2023-11-28,0,0
+Google Midlothian,TX,2024-10-01,0,0
+Google Midlothian,TX,2026-04-19,69,82
+Google Midlothian,TX,2026-07-01,103,123
+Meta Gallatin,TN,2023-09-11,0,0
+Meta Gallatin,TN,2026-02-09,0,0
+Meta Gallatin,TN,2026-08-24,87,114
+STACK Infrastructure NVA02,VA,2019-10-19,0,0
+STACK Infrastructure NVA02,VA,2024-10-01,85,118
+STACK Infrastructure NVA02,VA,2026-02-14,85,118
+STACK Infrastructure NVA02,VA,2028-01-01,348,487
+CoreWeave Chester VA,VA,2023-09-18,0,0
+CoreWeave Chester VA,VA,2024-01-31,18,25
+CoreWeave Chester VA,VA,2024-04-30,27,38
+CoreWeave Chester VA,VA,2025-01-22,27,38
+CoreWeave Chester VA,VA,2026-05-20,82,114
+CoreWeave Chester VA,VA,2027-06-30,113,197
+Meta Sarpy,NE,2024-08-01,0,0
+Meta Sarpy,NE,2026-05-04,0,0
+Meta Sarpy,NE,2026-08-02,80,105
+Google Arcola,VA,2024-10-01,0,0
+Google Arcola,VA,2025-09-08,0,0
+Google Arcola,VA,2026-04-09,0,0
+Google Arcola,VA,2026-06-16,77,93
+Microsoft SAT40,TX,2018-12-28,0,0
+Microsoft SAT40,TX,2024-05-24,47,66
+Microsoft SAT40,TX,2025-12-01,75,106
+Microsoft SAT40,TX,2026-02-04,75,106
+CoreWeave Ellendale ND,ND,2023-10-31,0,0
+CoreWeave Ellendale ND,ND,2025-05-28,0,0
+CoreWeave Ellendale ND,ND,2025-08-29,0,0
+CoreWeave Ellendale ND,ND,2025-10-27,50,65
+CoreWeave Ellendale ND,ND,2025-11-24,68,88
+CoreWeave Ellendale ND,ND,2026-03-27,68,88
+CoreWeave Ellendale ND,ND,2026-06-30,68,88
+CoreWeave Ellendale ND,ND,2026-12-31,88,114
+CoreWeave Ellendale ND,ND,2027-06-01,400,520
+CoreWeave Marble NC,NC,2024-06-25,0,0
+CoreWeave Marble NC,NC,2026-03-13,36,50.4
+CoreWeave Marble NC,NC,2026-04-17,36,50.4
+CoreWeave Marble NC,NC,2026-05-06,65,91
+Stream Phoenix,AZ,2023-08-01,0,0
+Stream Phoenix,AZ,2026-01-31,0,0
+Stream Phoenix,AZ,2026-05-01,64,77
+Stream Phoenix,AZ,2030-01-01,220,267
+Core42 Lake Mariner,NY,2024-10-01,0,0
+Core42 Lake Mariner,NY,2025-10-01,16,19
+Core42 Lake Mariner,NY,2026-03-02,16,19
+Core42 Lake Mariner,NY,2026-03-31,58,58
+Core42 Lake Mariner,NY,2026-07-23,58,58
+Microsoft-Nebius New Jersey,NJ,2024-05-31,0,0
+Microsoft-Nebius New Jersey,NJ,2025-12-15,0,0
+Microsoft-Nebius New Jersey,NJ,2026-04-15,50,70
+Microsoft-Nebius New Jersey,NJ,2026-07-12,50,70
+Microsoft SAT14,TX,2022-02-18,0,0
+Microsoft SAT14,TX,2024-07-01,19,26
+Microsoft SAT14,TX,2025-08-03,19,26
+Microsoft SAT14,TX,2026-02-28,19,26
+Microsoft SAT14,TX,2026-03-31,47,66
+Vantage TX1,TX,2023-12-15,0,0
+Vantage TX1,TX,2026-02-15,32,44.8
+Vantage TX1,TX,2027-08-31,128,179.2
+CoreWeave Dalton 1 & 2,GA,2024-06-03,0,0
+CoreWeave Dalton 1 & 2,GA,2025-05-01,0,0
+CoreWeave Dalton 1 & 2,GA,2025-08-29,0,0
+CoreWeave Dalton 1 & 2,GA,2026-02-20,28,40
+xAI QTS Atlanta,GA,2024-01-23,0,0
+xAI QTS Atlanta,GA,2025-02-20,17.32971,24
+xAI QTS Atlanta,GA,2025-08-21,17.32971,24
+xAI QTS Atlanta,GA,2026-07-10,17.32971,24
+Meta Hyperion,LA,2024-12-20,0,0
+Meta Hyperion,LA,2025-10-19,0,0
+Meta Hyperion,LA,2026-04-19,0,0
+Meta Hyperion,LA,2026-09-19,0,0
+Meta Hyperion,LA,2028-12-31,1117,1508
+Meta Hyperion,LA,2029-12-31,2064,2786
+OpenAI Stargate New Mexico,NM,2025-10-01,0,0
+OpenAI Stargate New Mexico,NM,2026-02-06,0,0
+OpenAI Stargate New Mexico,NM,2026-06-22,0,0
+OpenAI Stargate New Mexico,NM,2028-12-31,1750,2450
+OpenAI Stargate Shackelford,TX,2025-08-01,0,0
+OpenAI Stargate Shackelford,TX,2026-01-18,0,0
+OpenAI Stargate Shackelford,TX,2026-04-14,0,0
+OpenAI Stargate Shackelford,TX,2026-09-04,0,0
+OpenAI Stargate Shackelford,TX,2027-08-15,140,196
+OpenAI Stargate Shackelford,TX,2027-10-19,280,392
+OpenAI Stargate Shackelford,TX,2027-11-18,420,588
+OpenAI Stargate Shackelford,TX,2028-02-11,560,784
+OpenAI Stargate Shackelford,TX,2028-03-08,700,980
+OpenAI Stargate Shackelford,TX,2028-04-04,840,1176
+OpenAI Stargate Shackelford,TX,2028-05-12,980,1372
+OpenAI Stargate Shackelford,TX,2028-10-17,1120,1568
+OpenAI Stargate Shackelford,TX,2028-10-18,1260,1764
+OpenAI Stargate Shackelford,TX,2028-11-11,1400,1960
+QTS Cedar Rapids,IA,2024-12-01,0,0
+QTS Cedar Rapids,IA,2025-10-27,0,0
+QTS Cedar Rapids,IA,2026-04-16,0,0
+QTS Cedar Rapids,IA,2026-05-07,0,0
+QTS Cedar Rapids,IA,2026-10-23,0,0
+QTS Cedar Rapids,IA,2026-12-31,448,627
+QTS Cedar Rapids,IA,2027-11-15,1133,1587
+OpenAI Stargate Michigan,MI,2025-12-04,0,0
+OpenAI Stargate Michigan,MI,2026-01-20,0,0
+OpenAI Stargate Michigan,MI,2026-03-12,0,0
+OpenAI Stargate Michigan,MI,2028-12-31,988,1383
+OpenAI Stargate Wisconsin,WI,2026-01-02,0,0
+OpenAI Stargate Wisconsin,WI,2026-02-14,0,0
+OpenAI Stargate Wisconsin,WI,2026-07-24,0,0
+OpenAI Stargate Wisconsin,WI,2028-12-31,902,1300
+Goodnight,TX,2025-05-19,0,0
+Goodnight,TX,2025-10-16,0,0
+Goodnight,TX,2025-12-23,0,0
+Goodnight,TX,2026-04-16,0,0
+Goodnight,TX,2026-09-20,0,0
+Goodnight,TX,2027-03-15,103,132.5
+Goodnight,TX,2027-05-15,206,265
+Goodnight,TX,2027-10-01,1006,1294.1
+OpenAI Stargate Milam,TX,2025-09-27,0,0
+OpenAI Stargate Milam,TX,2026-01-04,0,0
+OpenAI Stargate Milam,TX,2026-03-23,0,0
+OpenAI Stargate Milam,TX,2028-12-31,857,1200
+Crusoe Abilene Expansion,TX,2025-11-02,0,0
+Crusoe Abilene Expansion,TX,2026-01-15,0,0
+Crusoe Abilene Expansion,TX,2027-09-17,336,470
+Crusoe Abilene Expansion,TX,2027-11-11,672,941
+Google Cedar Rapids,IA,2024-05-01,0,0
+Google Cedar Rapids,IA,2025-10-27,0,0
+Google Cedar Rapids,IA,2025-12-29,0,0
+Google Cedar Rapids,IA,2026-04-16,0,0
+Google Cedar Rapids,IA,2026-08-31,0,0
+Google Cedar Rapids,IA,2026-10-23,0,0
+Google Cedar Rapids,IA,2026-12-31,145,175
+Google Cedar Rapids,IA,2027-08-28,291,349
+Google Cedar Rapids,IA,2027-12-26,436,524
+Google Cedar Rapids,IA,2029-03-23,582,698
+Meta Bowling Green,OH,2024-11-01,0,0
+Meta Bowling Green,OH,2026-02-14,0,0
+Meta Bowling Green,OH,2026-07-30,0,0
+Meta Bowling Green,OH,2027-02-01,86,117
+Meta Bowling Green,OH,2027-04-01,163,220
+Meta Bowling Green,OH,2028-01-01,422,570
+QTS Eagle Mountain,UT,2024-04-01,0,0
+QTS Eagle Mountain,UT,2026-05-02,0,0
+QTS Eagle Mountain,UT,2026-12-31,203,274
+QTS Eagle Mountain,UT,2027-07-01,304,411
+Anthropic River Bend,LA,2025-09-01,0,0
+Anthropic River Bend,LA,2026-04-01,0,0
+Anthropic River Bend,LA,2026-10-09,0,0
+Anthropic River Bend,LA,2027-09-30,61,83
+Anthropic River Bend,LA,2027-12-31,245,330
+Anthropic Barber Lake,TX,2025-09-18,0,0
+Anthropic Barber Lake,TX,2025-11-29,0,0
+Anthropic Barber Lake,TX,2026-07-30,0,0
+Anthropic Barber Lake,TX,2026-12-30,168,244
+Anthropic Barber Lake,TX,2027-04-30,207,300
+OpenAI Stargate Lordstown,OH,2025-10-12,0,0
+OpenAI Stargate Lordstown,OH,2026-02-27,0,0
+OpenAI Stargate Lordstown,OH,2026-07-30,0,0
+OpenAI Stargate Lordstown,OH,2027-03-01,214,300
+Anthropic Abernathy,TX,2025-12-01,0,0
+Anthropic Abernathy,TX,2026-03-01,0,0
+Anthropic Abernathy,TX,2026-05-13,0,0
+Anthropic Abernathy,TX,2026-12-31,168,240
+CoreWeave Muskogee OK,OK,2024-11-18,0,0
+CoreWeave Muskogee OK,OK,2026-04-09,0,0
+CoreWeave Muskogee OK,OK,2026-06-13,0,0
+CoreWeave Muskogee OK,OK,2026-12-31,70,98
+CoreWeave Muskogee OK,OK,2027-12-31,153,181
+CoreWeave Lancaster Greenfield site,PA,2025-07-15,0,0
+CoreWeave Lancaster Greenfield site,PA,2026-07-13,0,0
+CoreWeave Lancaster Greenfield site,PA,2027-06-30,92,124

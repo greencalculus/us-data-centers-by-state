@@ -1,0 +1,10 @@
+{
+ "us_home_kwh_per_year": 10620.9,
+ "months": [
+  "2025-10",
+  "2026-09"
+ ],
+ "source": "US EIA, Form EIA-861M sales to ultimate customers, residential sales divided by residential customers, summed over 12 months",
+ "source_url": "https://www.eia.gov/electricity/data/eia861m/",
+ "method": "homes = MW x 1000 x 8760 / kWh per home; assumes the site draws that power every hour of the year, so it is an upper bound"
+}

@@ -1,32 +1,41 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below, and cite the original publisher of any figure you use."
 type: dataset
-title: "US Data Centers by State: Every Published Count"
+title: "US Data Centers by State: Counts, Power and the Largest AI Campuses"
 abstract: >
-  Every published count of US data centers we could verify, side by side and by state: Data Center
-  Map (via Pew Research), dcmap.us, Visual Capitalist, US Census County Business Patterns and JLARC,
-  with what each source counts and the date it describes, plus data center electricity shares (EPRI,
-  LBNL) and Virginia power, water, bill and jobs figures.
+  How many data centers each US state has by stage (operating, under construction, planned, paused)
+  and the power each stage publishes (dcmap.us, December 2026); the 79 largest US AI campuses by IT
+  power now, with dated power timelines (Epoch AI) and a US homes equivalent (EIA-861M); and 128
+  published counts side by side from Data Center Map via Pew, dcmap.us, Visual Capitalist, Census
+  County Business Patterns and JLARC, with EPRI and LBNL electricity figures.
 authors:
   - family-names: Say
     given-names: Jeremiah
     affiliation: "GreenCalculus"
+    orcid: "https://orcid.org/0009-0009-2025-7691"
 doi: "10.5281/zenodo.23557980"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.23557980"
     description: "Concept DOI (always the latest version)"
   - type: doi
+    value: "10.5281/zenodo.25448426"
+    description: "Version 2026.12.20"
+  - type: doi
     value: "10.5281/zenodo.23557981"
     description: "Version 2026.10.22"
-version: "2026.10.22"
-date-released: "2026-10-22"
+version: "2026.12.20"
+date-released: "2026-12-20"
 url: "https://greencalculus.com/data/data-centers-by-state/"
 repository-code: "https://github.com/greencalculus/us-data-centers-by-state"
 license: CC-BY-4.0
 keywords:
   - data centers
   - data centers by state
+  - largest data centers
+  - AI data centers
+  - data center power
+  - data center pipeline
   - Virginia data centers
   - data center electricity
   - data center water use
